@@ -1,3 +1,26 @@
 //
 // Created by Jib on 02.12.2026.
 //
+#include <string>
+#include <fstream>
+#include <iostream>
+
+
+std::string read_file(std::string file_path) {
+    std::string file_contents;
+    std::ifstream file_in;
+    file_in.open(file_path);
+    while(file_in) {
+        std::string line;
+        std::getline(file_in, line);
+        file_contents += line + "\n";
+    }
+    file_in.close();
+    return file_contents;
+}
+
+
+
+void write_file(std::string file_path) {
+
+}
