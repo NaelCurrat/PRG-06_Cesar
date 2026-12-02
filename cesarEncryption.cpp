@@ -8,14 +8,21 @@
 #include <string>
 
 void cesarEncryption(std::string sourceFile, std::string destFile, int key, bool isEncryption) {
+    int encrypt = isEncryption ? 1 : -1;
+    int numeroChar;
+    std::string destContent;
     if (key > 0 && key <= 25) {
         std::string sourceContent = read_file(sourceFile);
-        if (isEncryption) {
-            
-        }else {
 
-        }
-
+            for (int i = 0; i < sourceContent.length(); i++) {
+                if (sourceContent[i] >= 'A' && sourceContent[i] <= 'Z' || sourceContent[i] >= 'a' && sourceContent[i] <= 'z') {
+                    numeroChar = sourceContent[i];
+                    numeroChar += (key * encrypt) % 26;
+                    sourceContent[i] = numeroChar;
+                    destContent += sourceContent[i];
+                }
+            }
+        write_file(destFile, destContent);
     }else if (key == 0){
         std::cout << "Clé nulle : aucun fichier de sortie produit." << std::endl;
 
