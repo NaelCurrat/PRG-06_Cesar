@@ -6,7 +6,7 @@
 #define INC_06_CESAR_USERINTERACTIONS_H
 #include <string>
 
-read_file(std::string file_path);
-write_file(std::string file_path);
+std::string read_file(std::string file_path);
+void write_file(std::string file_path);
 #endif //INC_06_CESAR_USERINTERACTIONS_H
 
