@@ -7,15 +7,20 @@
 
 
 std::string read_file(std::string file_path) {
+
     std::string file_contents;
     std::ifstream file_in;
     file_in.open(file_path);
-    while(file_in) {
-        std::string line;
-        std::getline(file_in, line);
-        file_contents += line + "\n";
+    if (!file_in) {
+        throw std::runtime_error("Could not open file");
+    }else {
+        while(file_in) {
+            std::string line;
+            std::getline(file_in, line);
+            file_contents += line + "\n";
+        }
+        file_in.close();
     }
-    file_in.close();
     return file_contents;
 }
 
