@@ -5,4 +5,7 @@ set(CMAKE_CXX_STANDARD 20)
 
 add_executable(06_Cesar main.cpp
         fileManagement.h
-        fileManagement.cpp)
+        fileManagement.cpp
+        cesarEncryption.h
+        cesarEncryption.cpp
+)
