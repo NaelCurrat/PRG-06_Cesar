@@ -13,7 +13,7 @@ std::string read_file(std::string file_path) {
     while(file_in) {
         std::string line;
         std::getline(file_in, line);
-        file_contents += line;
+        file_contents += line + "\n";
     }
     file_in.close();
     return file_contents;
