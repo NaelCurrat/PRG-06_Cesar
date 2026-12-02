@@ -4,9 +4,7 @@ project(06_Cesar)
 set(CMAKE_CXX_STANDARD 20)
 
 add_executable(06_Cesar main.cpp
-        encrypt.h
-        encrypt.cpp
-        decrypt.h
-        decrypt.cpp
+        cesarEncryption.h
+        cesarEncryption.cpp
         fileManagement.h
         fileManagement.cpp)
