@@ -7,6 +7,6 @@
 #include <string>
 
 std::string read_file(std::string file_path);
-void write_file(std::string file_path);
+void write_file(std::string file_path, std::string content);
 #endif //INC_06_CESAR_USERINTERACTIONS_H
 
