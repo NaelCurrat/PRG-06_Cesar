@@ -26,10 +26,15 @@ void cesarEncryption(std::string sourceFile, std::string destFile, int key, bool
                     destContent += numeroChar;
             }
         write_file(destFile, destContent);
+        if (isEncryption) {
+            std::cout << "Texte chiffre enregistre dans " << destFile << std::endl;
+        }else {
+            std::cout << "Texte dechiffre enregistre dans " << destFile << std::endl;
+        }
     }else if (key == 0){
-        std::cout << "Clé nulle : aucun fichier de sortie produit." << std::endl;
+        throw std::invalid_argument("Clé nulle : aucun fichier de sortie produit.");
 
     }else {
-        std::cerr << "La clé n'est pas compris entre 0 et 25" << std::endl;
+        throw std::invalid_argument("La clé n'est pas compris entre 0 et 26");
     }
 }

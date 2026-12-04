@@ -11,7 +11,7 @@ std::string read_file(std::string file_path) {
     std::ifstream file_in;
     file_in.open(file_path);
     if (!file_in) {
-        throw std::runtime_error("Could not open file");
+        throw std::runtime_error("Impossible d'ouvrir le fichier.");
     }
     while(file_in) {
         std::string line;
