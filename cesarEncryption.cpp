@@ -32,9 +32,9 @@ void cesarEncryption(std::string sourceFile, std::string destFile, int key, bool
             std::cout << "Texte dechiffre enregistre dans " << destFile << std::endl;
         }
     }else if (key == 0){
-        throw std::invalid_argument("Clé nulle : aucun fichier de sortie produit.");
+        throw std::invalid_argument("Cle nulle : aucun fichier de sortie produit.");
 
     }else {
-        throw std::invalid_argument("La clé n'est pas compris entre 0 et 26");
+        throw std::invalid_argument("La cle n'est pas compris entre 0 et 26");
     }
 }
