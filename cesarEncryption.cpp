@@ -44,5 +44,5 @@ void encrypt(std::string sourceFile, std::string destFile, int key) {
 }
 
 void decrypt(std::string sourceFile, std::string destFile, int key) {
-    cesarEncryption(sourceFile, destFile, key, false;
+    cesarEncryption(sourceFile, destFile, key, false);
 }
