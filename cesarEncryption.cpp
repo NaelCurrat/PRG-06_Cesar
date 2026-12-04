@@ -38,3 +38,11 @@ void cesarEncryption(std::string sourceFile, std::string destFile, int key, bool
         throw std::invalid_argument("La cle n'est pas compris entre 0 et 26");
     }
 }
+
+void encrypt(std::string sourceFile, std::string destFile, int key) {
+    cesarEncryption(sourceFile, destFile, key, true);
+}
+
+void decrypt(std::string sourceFile, std::string destFile, int key) {
+    cesarEncryption(sourceFile, destFile, key, false;
+}

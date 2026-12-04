@@ -9,8 +9,8 @@ int main() {
     std::string dechiffre = "C:/HEIGVD-LABO/HEIGVD-PRG1/PRG-06_Cesar/06_Cesar/fichiers_txt/dechiffre.txt";
     int key = 45;
     try {
-        cesarEncryption(clair, chiffre, key, true);
-        cesarEncryption(chiffre, dechiffre, key, false);
+        encrypt(clair, chiffre, key);
+        decrypt(chiffre, dechiffre, key);
     }catch ( std::exception &e ) {
         std::cout << e.what() << std::endl;
     }
